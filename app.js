@@ -34,6 +34,10 @@ console.log(a%b);
 console.log(++a, ++b);
 console.log(--a, b--);
 console.log(a**b);
+let a = 2;
+let b = 4;
+console.log(a++);
+console.log(a++);
 
 if statment
 
