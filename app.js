@@ -277,3 +277,92 @@ let a = 2;
 let b = 4;
 console.log(a++);
 console.log(a++);
+
+
+for loop  => for loop , for in loop , for each loop, 
+while loop , do while loop
+
+let text = 'javascript 2k26';
+for(let i=1; i<=20; i++){
+    console.log(i,')' + text);
+    
+}
+let text = 'zoha khalil';
+for(let i=20; i>=1; i--){
+    console.log(i+')' + text);
+    
+}
+for(let i = 1; i<=20; i++){
+    if(i%2==0){
+        console.log(i+')Even');
+        
+    }
+    else{
+        console.log(i+') Odd');
+        
+    }
+}
+let names = ['zoha','khalil','abya','zunaira','nosheen','areeba','ahmed'];
+let idno = [6542,5542,5747,8849,8365,4672,8692,76882,6645];
+
+for(let i = 0;i<names.lenght;i++){
+    console.log("<b>Student Name: </b>" , names[i],"<br>","<b>idno: </b>" , idno[i],"<br>");
+
+}
+let num = +prompt('Enter Any Number You Want:❤🧡');
+let range = +prompt("Enter Any range of the table:");
+for(let i=1; i<=range; i++){
+    document.write(num , " x " , i , ' = ' , num*i , "<br>")
+}
+let check = prompt('Enter You City Name:').toLowerCase();
+let cleanestCity = ['islamabad','lahore','quetta','murree','peshawer','kashmir','hydrabad'];
+let matchFound =  false;
+for(let i=0; i<cleanestCity.length; i++){
+    if(check === cleanestCity [i]){
+        matchFound = true;
+        document.writeln('You City is One of the cleanest city🧡💞');
+        break;
+    }
+}
+if(!matchFound){
+    document.writeln('Sorroy, Its Not In The List');
+}
+
+
+let name = ['zunaira','abya','nosheen','zoha','fatima','areeba','yusra'];
+let ranks = ['1<sup>st</sup>' ,'2<sup>nd</sup>','3<sup>rd</sup>'];
+
+let Studentranks = false;
+let checkid = +prompt('Enter You  correct name:');
+for(let i=0; i< name.lenght; i++){
+    if( checkid === name[i]){
+        Studentranks = true;
+        if(i<3){
+            document.write('Congratulation You Got' , ranks[i] ,"position")
+        }
+        else{
+            document.writeln('Congrants you pass!');
+        }
+        break;
+    }
+}
+if(!Studentranks){
+    document.writeln("Better Luck Next Time!");
+}
+
+let range = (Math.random()*10)+1
+console.log(range);
+
+
+
+charAt()
+
+let text = "javascript is a very fast programming language";
+console.log(text.charAt(5));
+
+indexOf()
+
+let para =`A paragraph is a self-contained jav section of writing—usually one or more sentences—that focuses on a single main idea or point, marked visually by Jav  indentation or a blank line. As a verb, it means to write in jaV paragraphs or divide text into  jav them.`;
+
+console.log(para. lastIndexOf('or'));
+
